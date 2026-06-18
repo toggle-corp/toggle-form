@@ -7,6 +7,8 @@ export {
     accumulateValues,
     accumulateErrors,
     accumulateDifferentialErrors,
+    accumulateVisibility,
+    accumulateConstraints,
     analyzeErrors,
     addCondition,
 } from './schema';
@@ -18,12 +20,19 @@ export {
 export type {
     Schema,
     LiteralSchema,
+    LiteralSchemaMessages,
     ArraySchema,
     ObjectSchema,
     Error,
     LeafError,
     ArrayError,
     ObjectError,
+    VisibilityMap,
+    Visibility,
+    ObjectVisibility,
+    ArrayVisibility,
+    FieldConstraints,
+    ConstraintMap,
 } from './schema';
 // FIXME: rename
 export {
@@ -59,4 +68,7 @@ export {
 export {
     createSubmitHandler,
 } from './submissionHelper';
+export {
+    getVisibilityObject,
+} from './visibilityAccessHelper';
 export * from './validation';
